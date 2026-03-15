@@ -1,0 +1,319 @@
+@import url('https://fonts.googleapis.com/css2?family=Battambang:wght@100;300;400;700;900&family=Fasthand&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Koulen&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Quicksand:wght@300..700&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(214, 213, 213);
+    font-family: "Battambang", system-ui;
+}
+/* ==================== Logo */
+.container-logo{
+    width: 100%;
+    height: 140px;
+    background-color: black;
+    
+}
+.container-logo .logo{
+    width: 1280px;
+    height: 100%;
+    margin: auto;
+    padding:  20px 0px; 
+}
+.container-logo .logo .logo-img{
+    width: 100px;
+    height:100%;
+    border-radius: 50%;    
+    
+}
+.container-logo .logo .logo-img img{
+    border-radius: 50%;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    cursor: pointer;
+    
+}
+
+/* ======================= Nav-Link */
+.navbar{
+    width: 100%;
+    height: 50px;
+    background-color: rgb(17, 14, 182);
+}
+.navbar .nav-link{
+    width: 1280px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin: auto;
+    
+}
+.navbar .nav-link li{
+    list-style: none;
+    
+
+}
+.navbar .nav-link li a{
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* =========================> box-container */
+.icon-content{
+    width: 1280px;
+    height: 36px;
+    margin:auto;
+    margin-top: 50px;
+    overflow: hidden;
+}
+.icon-content .icon-box{
+    width: 67.5%;
+    height: 100%;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+
+}
+.icon-content .icon-box .fa-list{
+   background-color: transparent;
+   transition: 0.5s ease-in;
+   width: 30px;
+   border-radius: 50%;
+    
+}
+.icon-content .icon-box .fa-list:hover{
+   background-color: rgb(199, 199, 199);
+   cursor: progress;
+   padding: 8px;
+    
+}
+.icon-content .icon-box .fa-table-cells-large{
+   background-color: transparent;
+   transition: 0.5s ease-in;
+   width: 30px;
+   border-radius: 50%;
+    
+}
+.icon-content .icon-box .fa-table-cells-large:hover{
+   background-color: rgb(199, 199, 199);
+   cursor: progress;
+   padding: 8px;
+    
+}
+.box-container{
+    width: 1280px;
+    height: auto;
+    margin: auto;
+    display: flex;
+    gap: 30px;
+}
+.box-container .box-container-left{
+    width: 70%;
+    height: 100%;
+    background-color: rgb(255, 255, 255);
+    overflow: hidden;
+    box-shadow: rgba(0, 0, 0, 0.2) 0px 12px 28px 0px, rgba(0, 0, 0, 0.1) 0px 2px 4px 0px, rgba(255, 255, 255, 0.05) 0px 0px 0px 1px inset;
+}
+.box-container .box-container-left .box-left-1{
+    width: 100%;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    overflow: hidden;
+    
+}
+.box-container .box-container-left .box-left-1 .box-1{
+    width: 50%;
+    height: 100%;
+    margin: 20px;
+
+}
+.box-container .box-container-left .box-left-1 .box-1 .box-img {
+    width: 100%;
+    height: 70%;
+    object-fit: cover;
+    background-color: black;
+    overflow: hidden;
+    cursor: pointer; 
+    
+}
+.box-container .box-container-left .box-left-1 .box-1 .box-img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(100%);
+    transition: all 0.5s ease-in-out;
+    
+}
+.box-container .box-container-left .box-left-1 .box-1 .box-img img:hover{
+    transform: scale(95%);
+    
+}
+.box-container .box-container-left .box-left-1 .box-1 h3{
+    font-size: 18px;
+    font-weight: 800;
+    line-height: 25px;
+    margin-top: 8px;
+}
+/* =======new */
+.box-container .box-container-left .box-left-2{
+   width: 100%;
+    height: 250px;
+    display: flex;
+    margin-top: 30px;
+    overflow: hidden;
+
+}
+.box-container .box-container-left .box-left-2 .box-3{
+    width: 33%;
+    height: 100%;
+    margin-left: 15px;
+    margin-right: 15px;
+    overflow: hidden;
+}
+.box-container .box-container-left .box-left-2 .box-3 .box-img{
+    width: 100%;
+    height: 70%;
+    object-fit: cover;
+    background-color: black;
+    overflow: hidden;
+    cursor: pointer; 
+}
+.box-container .box-container-left .box-left-2 .box-3 .box-img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(100%);
+    transition: all 0.5s ease-in-out;
+}
+.box-container .box-container-left .box-left-2 .box-3 .box-img img:hover{
+    transform: scale(95%);
+
+}
+.box-container .box-container-left .box-left-2 .box-3 h3{
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 22px;
+    margin-top: 8px;
+
+}
+.box-container .box-container-right{
+    width: 30%;
+    height: auto;
+}
+.box-container .box-container-right h2{
+    color: gray;
+}
+.box-container .box-container-right .border{
+    width: 60px;
+    height: 3px;
+    background-color: rgb(206, 17, 17);
+}
+.box-container .box-container-right .box-right{
+    width: 100%;
+    height: 60px;
+    margin-top: 20px;
+    display: flex;
+    overflow: hidden;
+}
+.box-container .box-container-right .box-right .box-img{
+    width: 20%;
+    height: 70%;
+    
+}
+.box-container .box-container-right .box-right .box-img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    cursor: progress;
+    
+}
+.box-container .box-container-right .box-right .box-txt{
+    width: 80%;
+    height: 100%;
+    color: rgb(99, 98, 98);
+    margin: 0px 10px;
+    line-height: 20px;
+}
+
+/* ===============================> footer */
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 70px;
+    background-color: black;
+    cursor: pointer;
+}
+.footer_bg{
+    padding-top: 25px;
+    padding-bottom: 30px;
+    display: flex;
+    height: 100%;
+    width: 80%;
+    
+}
+.footer_bg .footer_logo{
+    border-radius: 50%;
+    width: 30%;
+    font-family: "Battambang", system-ui;
+    color: aliceblue;
+    
+}
+.footer_bg .footer_logo .logo_img img{
+    border-radius: 50%;
+    width: 100px;
+    object-fit: cover;
+}
+.footer_bg .footer_about{
+    font-family: "Battambang", system-ui;
+    color: aliceblue;
+    width: 40%;
+}
+.footer_about .text_about{
+    margin-top: 20px;
+}
+.footer_about .text_about b{
+    font-size: 25px;
+}
+.footer_about .logo img{
+    margin-top: 20px;
+    width: 45px;
+}
+.footer_bg .footer_social{
+    margin-top: 20px;
+    color: aliceblue;
+    width: 30%;
+}
+.footer_bg .footer_social .text{
+    
+    font-size: 25px;
+    
+}
+.footer_bg .footer_social .icon{
+    margin: 30px 0px;
+    display: flex;
+}
+.footer_bg .footer_social .icon .icon-bg{
+    color: rgb(180, 178, 178);
+    font-size: 25px;
+    gap: 5px;
+}
+.footer_bg .footer_social .icon .icon-bg:hover{
+    color: aliceblue;
+}
+.footer_bg .footer_social .contact small{
+    font-size: 17px;
+    font-family: "Battambang", system-ui;
+
+}

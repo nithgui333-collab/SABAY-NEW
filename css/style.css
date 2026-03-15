@@ -1,0 +1,973 @@
+@import url('https://fonts.googleapis.com/css2?family=Battambang:wght@100;300;400;700;900&family=Fasthand&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Koulen&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Quicksand:wght@300..700&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(214, 213, 213);
+    font-family: "Battambang", system-ui;
+}
+
+/* ==================== Logo */
+.container-logo{
+    width: 100%;
+    height: 140px;
+    background-color: black;
+    
+}
+.container-logo .logo{
+    width: 1280px;
+    height: 100%;
+    margin: auto;
+    padding:  20px 0px; 
+}
+.container-logo .logo .logo-img{
+    width: 100px;
+    height:100%;
+    border-radius: 50%;    
+    
+}
+.container-logo .logo .logo-img img{
+    border-radius: 50%;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    cursor: pointer;
+    
+}
+
+/* ======================= Nav-Link */
+.navbar{
+    width: 100%;
+    height: 50px;
+    background-color: rgb(17, 14, 182);
+}
+.navbar .nav-link{
+    width: 1280px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin: auto;
+    
+}
+.navbar .nav-link li{
+    list-style: none;
+    
+
+}
+.navbar .nav-link li a{
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+
+/* ======================= Content-1 */
+.container{
+    max-width: 1280px;
+    margin: auto;
+    height: 500px;
+    margin-top: 20px;
+    gap: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    
+}
+.container .box-r{
+    width: 75%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.container .box-r .box-r-chirld-r{
+    width:60%;
+    height: 100%;
+}
+.container .box-r .box-r-chirld-r .box-1{
+    width: 100%;
+    height: 50%;
+    position: relative;
+}
+.container .box-r .box-r-chirld-r .box-1 img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    
+}
+.container .box-r .box-r-chirld-r .box-1 h3{
+    bottom: 30px;
+    left: 20px;
+    position: absolute;
+    font-size: 18px;
+    color:whitesmoke;
+    line-height: 20px;
+    
+}
+.container .box-r .box-r-chirld-r .box-1 h3 span{
+    font-size: 12px;
+    color:whitesmoke;
+    
+}
+
+.container .box-r .box-r-chirld-r .box-2{
+    width: 100%;
+    height: 50%;
+    position: relative;
+}
+.container .box-r .box-r-chirld-r .box-2 h3{
+    bottom: 30px;
+    left: 20px;
+    position: absolute;
+    font-size: 18px;
+    color:whitesmoke;
+    line-height: 20px;
+    
+}
+.container .box-r .box-r-chirld-r .box-2 h3 span{
+    font-size: 12px;
+    color:whitesmoke;
+    
+}
+.container .box-r .box-r-chirld-r .box-2 img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    
+}
+.container .box-r .box-r-chirld-l{
+    width: 40%;
+    height: 100%;
+}
+.container .box-r .box-r-chirld-l .box-1{
+    width: 100%;
+    height: 50%;
+    position: relative;
+}
+.container .box-r .box-r-chirld-l .box-1 img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.container .box-r .box-r-chirld-l .box-1 h3{
+    bottom: 30px;
+    left: 20px;
+    position: absolute;
+    font-size: 18px;
+    color:whitesmoke;
+    line-height: 20px;
+}
+.container .box-r .box-r-chirld-l .box-1 h3 span{
+    font-size: 12px;
+    color:whitesmoke;
+}
+.container .box-r .box-r-chirld-l .box-2{
+    width: 100%;
+    height: 50%;
+    position: relative;
+}
+.container .box-r .box-r-chirld-l .box-2 img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.container .box-r .box-r-chirld-l .box-2 h3{
+    bottom: 30px;
+    left: 20px;
+    position: absolute;
+    font-size: 18px;
+    color:whitesmoke;
+    line-height: 20px;
+}
+.container .box-r .box-r-chirld-l .box-2 h3 span{
+    font-size: 12px;
+    color:whitesmoke;
+}
+
+
+.container .box-l{
+    width: 25%;
+    height: 100%;
+    overflow: hidden;
+
+}
+.container .box-l .box-t{
+    width: 100%;
+    height: 50%;
+    margin-bottom: 8px;
+    position: relative;
+}
+.container .box-l .box-t img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.container .box-l .box-t h3{
+    bottom: 30px;
+    left: 20px;
+    position: absolute;
+    font-size: 18px;
+    color:whitesmoke;
+    line-height: 20px;
+}
+.container .box-l .box-t h3 span{
+    font-size: 12px;
+    color:whitesmoke;
+}
+.container .box-l .box-b{
+    width: 100%;
+    height: 50%;
+    position: relative;
+}
+.container .box-l .box-b img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.container .box-l .box-b h3{
+    bottom: 30px;
+    left: 20px;
+    position: absolute;
+    font-size: 18px;
+    color:whitesmoke;
+    line-height: 20px;
+}
+.container .box-l .box-b h3 span{
+    font-size: 12px;
+    color:whitesmoke;
+}
+
+
+/* ======================= Content-2 */ 
+.container-1{
+    width: 1280px;
+    height: 650px;
+    background-color: rgb(255, 255, 255);
+    margin: 30px auto;
+    padding: 20px 30px;
+    overflow: hidden;
+    box-shadow: rgba(0, 0, 0, 0.2) 0px 12px 28px 0px, rgba(0, 0, 0, 0.1) 0px 2px 4px 0px, rgba(255, 255, 255, 0.05) 0px 0px 0px 1px inset;
+    
+}
+.container-1 .box-top{
+    width: 100%;
+    height: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2px;
+    margin-bottom: 10px;
+}
+.container-1 .box-top .box-top-3{
+    width: 33%;
+    height: 100%;
+    cursor: pointer;
+    
+    
+}
+.container-1 .box-top .box-top-3 .box-img{
+    width: 100%;
+    height: 70%;
+    overflow: hidden;
+    margin-bottom: 10px;
+    background-color: rgb(0, 0, 0);
+}
+.container-1 .box-top .box-top-3 .box-img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(100%);
+    transition: all 0.6s ease-in-out;
+    
+}
+.container-1 .box-top .box-top-3 .box-img img:hover{
+    transform: scale(95%);
+}
+
+.container-1 .box-top .box-top-3 .box-txt{
+    width: 100%;
+    height: 30%;
+}
+.container-1 .box-top .box-top-3 .box-txt h3{
+    font-size: 18px;
+    color: rgb(27, 27, 27);
+    line-height: 25px;
+     font-family: "Koh Santepheap", serif;
+     font-weight: 200;
+}
+
+
+.container-1 .box-bottom{
+    width: 100%;
+    height: 60%;
+}
+.container-1 .box-bottom .box-b-left{
+    width: 70%;
+    height: 100%;
+
+}
+.container-1 .box-bottom .box-b-left .box-b-t{
+    width: 100%;
+    height: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 10px;
+
+}
+.container-1 .box-bottom .box-b-left .box-b-t .box-4{
+    width: 25%;
+    height: 100%;
+    cursor: pointer;
+    
+
+
+}
+.container-1 .box-bottom .box-b-left .box-b-t .box-4 .box-img{
+    width: 100%;
+    height: 60%;
+    overflow: hidden;
+    margin-bottom: 5px;
+    background-color: black;
+    
+}
+.container-1 .box-bottom .box-b-left .box-b-t .box-4 .box-img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(100%);
+    transition: all 0.5s ease-in-out;
+    
+}
+.container-1 .box-bottom .box-b-left .box-b-t .box-4 img:hover{
+    transform: scale(95%);
+    
+}
+.container-1 .box-bottom .box-b-left .box-b-t .box-4 h3{
+    width: 100%;
+    height: 40%;
+    font-size: 14px;
+    line-height: 20px;
+    color: rgb(36, 35, 35);
+    font-weight: 300;
+    
+}
+
+.container-1 .box-bottom .box-b-right{
+    width: 30%;
+    height: 100%;
+
+}
+
+
+/* ======================= Content-3 */
+.container-2{
+    width: 1280px;
+    height: 400px;
+    background-color: rgb(255, 255, 255);
+    margin: 30px auto;
+    padding: 0px 30px;
+    padding-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    box-shadow: rgba(0, 0, 0, 0.2) 0px 12px 28px 0px, rgba(0, 0, 0, 0.1) 0px 2px 4px 0px, rgba(255, 255, 255, 0.05) 0px 0px 0px 1px inset;
+    
+}
+.container-2 .box-left{
+    width: 30%;
+    height: 100%;
+    overflow: hidden;
+    cursor: pointer;
+}
+.container-2 .box-left .box-l-2{
+    width: 100%;
+    height: 50%;
+
+}
+.container-2 .box-left .box-l-2 .img {
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    overflow: hidden;
+
+    
+}
+.container-2 .box-left .box-l-2 .img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(100%);
+    transition: all 0.5s ease-in-out;
+}
+.container-2 .box-left .box-l-2 .img img:hover{
+    transform: scale(95%);
+    
+}
+.container-2 .box-left .box-l-2 .txt{
+    width: 100%;
+    height: 100%;
+    background-color: rgb(212, 38, 38);
+}
+.container-2 .box-left .box-l-2 .txt h3{
+    font-size: 25px;
+    line-height: 30px;
+    text-align: left;
+    padding: 20px;
+    color: white;
+}
+
+.container-2 .box-right{
+    width: 70%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.container-2 .box-right .box-r-2{
+    width: 100%;
+    height: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.container-2 .box-right .box-r-2 .box-4{
+    width: 25%;
+    height: 100%;
+    
+}
+.container-2 .box-right .box-r-2 .box-4 .box-img{
+    width: 100%;
+    height: 50%;
+    background-color: black;
+    overflow: hidden;
+    cursor: pointer;
+}
+.container-2 .box-right .box-r-2 .box-4 .box-img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(100%);
+    transition: all 0.5s ease-in-out;
+    
+}
+.container-2 .box-right .box-r-2 .box-4 .box-img img:hover{
+    transform: scale(95%);
+    
+}
+.container-2 .box-right .box-r-2 .box-4 h3{
+    margin-top: 5px;
+    width: 100%;
+    height: 50%;
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 20px;
+}
+
+
+/* ======================= Content-4 */
+.container-3{
+    width: 1280px;
+    height: 400px;
+    background-color: rgb(255, 255, 255);
+    margin: 30px auto;
+    padding: 0px 30px;
+    padding-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    box-shadow: rgba(0, 0, 0, 0.2) 0px 12px 28px 0px, rgba(0, 0, 0, 0.1) 0px 2px 4px 0px, rgba(255, 255, 255, 0.05) 0px 0px 0px 1px inset;
+    
+}
+.container-3 .box-left{
+    width: 30%;
+    height: 100%;
+    overflow: hidden;
+    cursor: pointer;
+}
+.container-3 .box-left .box-l-2{
+    width: 100%;
+    height: 50%;
+
+}
+.container-3 .box-left .box-l-2 .img {
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    overflow: hidden;
+
+    
+}
+.container-3 .box-left .box-l-2 .img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(100%);
+    transition: all 0.5s ease-in-out;
+}
+.container-3 .box-left .box-l-2 .img img:hover{
+    transform: scale(95%);
+    
+}
+.container-3 .box-left .box-l-2 .txt{
+    width: 100%;
+    height: 100%;
+    background-color: rgb(22, 201, 31);
+}
+.container-3 .box-left .box-l-2 .txt h3{
+    font-size: 25px;
+    line-height: 30px;
+    text-align: left;
+    padding: 20px;
+    color: white;
+}
+
+.container-3 .box-right{
+    width: 70%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.container-3 .box-right .box-r-2{
+    width: 100%;
+    height: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.container-3 .box-right .box-r-2 .box-4{
+    width: 25%;
+    height: 100%;
+    
+}
+.container-3 .box-right .box-r-2 .box-4 .box-img{
+    width: 100%;
+    height: 50%;
+    background-color: black;
+    overflow: hidden;
+    cursor: pointer;
+}
+.container-3 .box-right .box-r-2 .box-4 .box-img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(100%);
+    transition: all 0.5s ease-in-out;
+    
+}
+.container-3 .box-right .box-r-2 .box-4 .box-img img:hover{
+    transform: scale(95%);
+    
+}
+.container-3 .box-right .box-r-2 .box-4 h3{
+    margin-top: 5px;
+    width: 100%;
+    height: 50%;
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 20px;
+}
+
+
+/* ======================= Content-5 */
+.container-4{
+    width: 1280px;
+    height: 400px;
+    background-color: rgb(255, 255, 255);
+    margin: 30px auto;
+    padding: 20px 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    box-shadow: rgba(0, 0, 0, 0.2) 0px 12px 28px 0px, rgba(0, 0, 0, 0.1) 0px 2px 4px 0px, rgba(255, 255, 255, 0.05) 0px 0px 0px 1px inset;
+    
+}
+.container-4 .box-left{
+    width: 30%;
+    height: 100%;
+    overflow: hidden;
+    cursor: pointer;
+}
+.container-4 .box-left .box-l-2{
+    width: 100%;
+    height: 50%;
+
+}
+.container-4 .box-left .box-l-2 .img {
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    overflow: hidden;
+
+    
+}
+.container-4 .box-left .box-l-2 .img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(100%);
+    transition: all 0.5s ease-in-out;
+}
+.container-4 .box-left .box-l-2 .img img:hover{
+    transform: scale(95%);
+    
+}
+.container-4 .box-left .box-l-2 .txt{
+    width: 100%;
+    height: 100%;
+    background-color: rgb(16, 35, 209);
+}
+.container-4 .box-left .box-l-2 .txt h3{
+    font-size: 25px;
+    line-height: 30px;
+    text-align: left;
+    padding: 20px;
+    color: white;
+}
+
+.container-4 .box-right{
+    width: 70%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.container-4 .box-right .box-r-2{
+    width: 100%;
+    height: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.container-4 .box-right .box-r-2 .box-4{
+    width: 25%;
+    height: 100%;
+    
+}
+.container-4 .box-right .box-r-2 .box-4 .box-img{
+    width: 100%;
+    height: 50%;
+    background-color: black;
+    overflow: hidden;
+    cursor: pointer;
+}
+.container-4 .box-right .box-r-2 .box-4 .box-img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(100%);
+    transition: all 0.5s ease-in-out;
+    
+}
+.container-4 .box-right .box-r-2 .box-4 .box-img img:hover{
+    transform: scale(95%);
+    
+}
+.container-4 .box-right .box-r-2 .box-4 h3{
+    margin-top: 5px;
+    width: 100%;
+    height: 50%;
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 20px;
+}
+
+
+/* ======================= Content-6 */
+.container-5{
+    width: 1280px;
+    height: 400px;
+    background-color: rgb(255, 255, 255);
+    margin: 30px auto;
+    padding: 20px 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    box-shadow: rgba(0, 0, 0, 0.2) 0px 12px 28px 0px, rgba(0, 0, 0, 0.1) 0px 2px 4px 0px, rgba(255, 255, 255, 0.05) 0px 0px 0px 1px inset;
+    
+}
+.container-5 .box-left{
+    width: 30%;
+    height: 100%;
+    overflow: hidden;
+    cursor: pointer;
+}
+.container-5 .box-left .box-l-2{
+    width: 100%;
+    height: 50%;
+
+}
+.container-5 .box-left .box-l-2 .img {
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    overflow: hidden;
+
+    
+}
+.container-5 .box-left .box-l-2 .img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(100%);
+    transition: all 0.5s ease-in-out;
+}
+.container-5 .box-left .box-l-2 .img img:hover{
+    transform: scale(95%);
+    
+}
+.container-5 .box-left .box-l-2 .txt{
+    width: 100%;
+    height: 100%;
+    background-color: rgb(197, 194, 10);
+}
+.container-5 .box-left .box-l-2 .txt h3{
+    font-size: 25px;
+    line-height: 30px;
+    text-align: left;
+    padding: 20px;
+    color: white;
+}
+
+.container-5 .box-right{
+    width: 70%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.container-5 .box-right .box-r-2{
+    width: 100%;
+    height: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.container-5 .box-right .box-r-2 .box-4{
+    width: 25%;
+    height: 100%;
+    
+}
+.container-5 .box-right .box-r-2 .box-4 .box-img{
+    width: 100%;
+    height: 50%;
+    background-color: black;
+    overflow: hidden;
+    cursor: pointer;
+}
+.container-5 .box-right .box-r-2 .box-4 .box-img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(100%);
+    transition: all 0.5s ease-in-out;
+    
+}
+.container-5 .box-right .box-r-2 .box-4 .box-img img:hover{
+    transform: scale(95%);
+    
+}
+.container-5 .box-right .box-r-2 .box-4 h3{
+    margin-top: 5px;
+    width: 100%;
+    height: 50%;
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 20px;
+}
+
+
+/* ======================= Content-7 */
+.container-6{
+    width: 1280px;
+    height: 400px;
+    background-color: rgb(255, 255, 255);
+    margin: 30px auto;
+    padding: 20px 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    box-shadow: rgba(0, 0, 0, 0.2) 0px 12px 28px 0px, rgba(0, 0, 0, 0.1) 0px 2px 4px 0px, rgba(255, 255, 255, 0.05) 0px 0px 0px 1px inset;
+    
+}
+.container-6 .box-left{
+    width: 30%;
+    height: 100%;
+    overflow: hidden;
+    cursor: pointer;
+}
+.container-6 .box-left .box-l-2{
+    width: 100%;
+    height: 50%;
+
+}
+.container-6 .box-left .box-l-2 .img {
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    overflow: hidden;
+
+    
+}
+.container-6 .box-left .box-l-2 .img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(100%);
+    transition: all 0.5s ease-in-out;
+}
+.container-6 .box-left .box-l-2 .img img:hover{
+    transform: scale(95%);
+    
+}
+.container-6 .box-left .box-l-2 .txt{
+    width: 100%;
+    height: 60%;
+    background-color: rgb(228, 30, 185);
+}
+.container-6 .box-left .box-l-2 .txt h3{
+    font-size: 25px;
+    line-height: 30px;
+    text-align: left;
+    padding: 20px;
+    color: white;
+}
+
+.container-6 .box-right{
+    width: 70%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.container-6 .box-right .box-r-2{
+    width: 100%;
+    height: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.container-6 .box-right .box-r-2 .box-4{
+    width: 25%;
+    height: 100%;
+    
+}
+.container-6 .box-right .box-r-2 .box-4 .box-img{
+    width: 100%;
+    height: 50%;
+    background-color: black;
+    overflow: hidden;
+    cursor: pointer;
+}
+.container-6 .box-right .box-r-2 .box-4 .box-img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(100%);
+    transition: all 0.5s ease-in-out;
+    
+}
+.container-6 .box-right .box-r-2 .box-4 .box-img img:hover{
+    transform: scale(95%);
+    
+}
+.container-6 .box-right .box-r-2 .box-4 h3{
+    margin-top: 5px;
+    width: 100%;
+    height: 50%;
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 20px;
+}
+
+/* ===============================> footer */
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 70px;
+    background-color: black;
+    cursor: pointer;
+}
+.footer_bg{
+    padding-top: 25px;
+    padding-bottom: 30px;
+    display: flex;
+    height: 100%;
+    width: 80%;
+    
+}
+.footer_bg .footer_logo{
+    border-radius: 50%;
+    width: 30%;
+    font-family: "Battambang", system-ui;
+    color: aliceblue;
+    
+}
+.footer_bg .footer_logo .logo_img img{
+    border-radius: 50%;
+    width: 100px;
+    object-fit: cover;
+}
+.footer_bg .footer_about{
+    font-family: "Battambang", system-ui;
+    color: aliceblue;
+    width: 40%;
+}
+.footer_about .text_about{
+    margin-top: 20px;
+}
+.footer_about .text_about b{
+    font-size: 25px;
+}
+.footer_about .logo img{
+    margin-top: 20px;
+    width: 45px;
+}
+.footer_bg .footer_social{
+    margin-top: 20px;
+    color: aliceblue;
+    width: 30%;
+}
+.footer_bg .footer_social .text{
+    
+    font-size: 25px;
+    
+}
+.footer_bg .footer_social .icon{
+    margin: 30px 0px;
+    display: flex;
+}
+.footer_bg .footer_social .icon .icon-bg{
+    color: rgb(180, 178, 178);
+    font-size: 25px;
+    gap: 5px;
+}
+.footer_bg .footer_social .icon .icon-bg:hover{
+    color: aliceblue;
+}
+.footer_bg .footer_social .contact small{
+    font-size: 17px;
+    font-family: "Battambang", system-ui;
+
+}
+
+
+
+
+
+
